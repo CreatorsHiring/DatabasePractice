@@ -14,8 +14,8 @@ app.set(path.join(__dirname, "views"));
 const connection = mysql.createConnection({
   host: 'localhost',
   user: 'root',
-  database: 'Practice3',
-  password: 'Akash@123'
+  database: '',// add your database name here
+  password: ''// add your password here
 });
 
 // let  createRandomUser = () => {
